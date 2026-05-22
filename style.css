@@ -1,0 +1,22 @@
+body{
+    font-family: Arial;
+    background: #f0f2f5;
+}
+
+.contenedor{
+    width: 300px;
+    margin: 100px auto;
+    background: white;
+    padding: 20px;
+    text-align: center;
+}
+
+input{
+    width: 90%;
+    margin: 10px;
+    padding: 10px;
+}
+
+button{
+    padding: 10px;
+}
